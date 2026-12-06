@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <cuda_runtime.h>
 
-#define N 10  // matrix size (N x N)
+#define N 1000  // matrix size (N x N)
 
 // each thread computes one element of C
 __global__ void matMul(int *A, int *B, int *C, int n) {
